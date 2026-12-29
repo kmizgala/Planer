@@ -1,0 +1,23 @@
+# prywatne dane - nigdy do repozytorium
+dane.json
+/*.json
+/*.ics
+
+# stare kopie aplikacji
+/wersja-*/
+
+# pliki budowane i tymczasowe
+*.apk
+*.apk.idsig
+node_modules/
+.wrangler/
+test-tmp.html
+*.log
+
+# sekrety i ustawienia tylko tego komputera
+.dev.vars
+.env
+*.jks
+*.keystore
+local.properties
+.claude/

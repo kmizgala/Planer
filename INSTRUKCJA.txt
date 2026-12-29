@@ -1,0 +1,26 @@
+PLANER NA WŁASNYM HOSTINGU (ok. 15 minut)
+
+1. SUPABASE (baza i logowanie)
+   a) Załóż konto na https://supabase.com i utwórz nowy projekt.
+   b) SQL Editor -> wklej całą zawartość pliku supabase.sql -> Run.
+   c) Authentication -> Users -> Add user: wpisz swój e-mail i nowe hasło (zaznacz Auto Confirm).
+   d) W ustawieniach logowania (Authentication -> Sign In / Providers) wyłącz "Allow new users to sign up".
+   e) Z ustawień API skopiuj Project URL oraz klucz anon (publishable).
+      NIGDY nie używaj klucza service_role ani secret.
+
+2. CONFIG
+   Otwórz web/config.js w Notatniku, wklej URL i klucz między cudzysłowy, zapisz.
+
+3. HOSTING
+   Kliknij dwa razy wgraj.cmd (opis w README.md, "Wgrywanie strony").
+   Dostaniesz adres strony.
+
+4. DANE
+   Otwórz adres, zaloguj się e-mailem i hasłem z punktu 1c.
+   Na dole strony kliknij "Wczytaj dane z pliku" i wybierz dane.json.
+   NIE wrzucaj dane.json na hosting - to Twoje prywatne dane.
+
+5. TELEFON
+   Otwórz ten sam adres, zaloguj się, z menu przeglądarki wybierz "Dodaj do ekranu głównego".
+
+Zmiany z drugiego urządzenia pojawiają się po powrocie do strony lub w ciągu ok. 30 sekund.
